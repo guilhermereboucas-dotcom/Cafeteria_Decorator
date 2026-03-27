@@ -12,11 +12,11 @@ public class ChantillyDecorator implements Bebida {
 
     @Override
     public String getDescricao() {
-       return " + chantilly";
+       return bebida.getDescricao() + " + chantilly";
     }
 
     @Override
     public double getPreco() {
-       return 3.0;
+       return bebida.getPreco() + 3.0;
     }
 }

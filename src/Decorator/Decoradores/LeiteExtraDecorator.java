@@ -12,11 +12,11 @@ public class LeiteExtraDecorator implements Bebida {
 
     @Override
     public String getDescricao() {
-        return " + leite extra";
+        return bebida.getDescricao() + " + leite extra";
     }
 
     @Override
     public double getPreco() {
-        return 2.0;
+        return bebida.getPreco() + 2.0;
     }
 }

@@ -12,12 +12,12 @@ public class CaldaChocolateDecorator implements Bebida {
     }
     @Override
     public String getDescricao() {
-        return " + calda de chocolate";
+        return bebida.getDescricao() +" + calda de chocolate";
     }
 
     @Override
     public double getPreco() {
-        return 2.5;
+        return bebida.getPreco() + 2.5;
 
     }
 }

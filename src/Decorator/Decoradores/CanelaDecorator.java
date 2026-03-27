@@ -12,11 +12,11 @@ public class CanelaDecorator implements Bebida {
 
     @Override
     public String getDescricao() {
-        return " + canela";
+        return bebida.getDescricao() + " + canela";
     }
 
     @Override
     public double getPreco() {
-        return 1.5;
+        return bebida.getPreco() + 1.5;
     }
 }
